@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "size": 5444685,
-  "sha256": "193e03859c70feff365e0e3abb1b3db17f27a5d662f940b9ea28290e1e7900d6",
-  "changelog": "1. 新增频道收藏：长按 OK 收藏，收藏频道自动置顶，分组栏新增「收藏」\n2. 手机端支持左右滑动换台、屏幕右侧上下滑动调亮度、单击呼出频道列表\n3. 新增开机自动播放上次频道（源管理 → 设置 中可关闭）",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "size": 5486006,
+  "sha256": "d357af67ec16ea51132b06317cf51b173ed3d31564303945837878078b4b38ac",
+  "changelog": "1. 同一个台标支持多条线路：自动探测可用线路，选最快的一条播放\n2. 记住每个台标上次播放成功的线路，下次自动优先使用\n3. 自定义源支持一台多线路写法：台名|地址1|地址2|地址3\n4. 支持 [分组名] / #GROUP:分组名 分段，导出按分组输出多线路\n5. 全新可爱卡通电视机图标与电视横版横幅",
   "apkUrls": [
-    "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.3/henan-livetv-1.0.3.apk",
-    "https://ghproxy.net/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.3/henan-livetv-1.0.3.apk",
-    "https://gh-proxy.com/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.3/henan-livetv-1.0.3.apk"
+    "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.4/henan-livetv-1.0.4.apk",
+    "https://ghproxy.net/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.4/henan-livetv-1.0.4.apk",
+    "https://gh-proxy.com/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.4/henan-livetv-1.0.4.apk"
   ]
 }
