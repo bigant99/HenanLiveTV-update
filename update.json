@@ -1,8 +1,8 @@
 {
   "versionCode": 3,
   "versionName": "1.0.2",
-  "size": 5433416,
-  "sha256": "2d40f270ee59fb365a1fd9c6bfd65e831dbf9ed357d4edd0c228aeb6f53bd99f",
+  "size": 5433741,
+  "sha256": "560de7d8c39eea7045ba268d33cc076b9f07dcb4b4106c7f4e85c853095e88ed",
   "changelog": "1. 播放中按 OK 键呼出频道列表：方向键选择、OK 切换、返回关闭\n2. 新增自动检查更新：发现新版本后可一键下载并安装\n3. 优化遥控器焦点、信息条与按键提示",
   "apkUrls": [
     "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.2/henan-livetv-1.0.2.apk",
