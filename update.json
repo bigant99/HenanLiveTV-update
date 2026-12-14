@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "size": 5486006,
-  "sha256": "d357af67ec16ea51132b06317cf51b173ed3d31564303945837878078b4b38ac",
-  "changelog": "1. 同一个台标支持多条线路：自动探测可用线路，选最快的一条播放\n2. 记住每个台标上次播放成功的线路，下次自动优先使用\n3. 自定义源支持一台多线路写法：台名|地址1|地址2|地址3\n4. 支持 [分组名] / #GROUP:分组名 分段，导出按分组输出多线路\n5. 全新可爱卡通电视机图标与电视横版横幅",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "size": 5497661,
+  "sha256": "b0f8faae813871e60758af419cdeec63b9162f0768c0649fe90458973baf52af",
+  "changelog": "1. 新增「在线更新源」：按电信/联通/移动分类一键下载或更新直播源\n2. 缓冲超过 6 秒自动切换下一条线路，不再停留在坏源上\n3. 连续稳定播放 45 秒的线路自动记为首选，下次进台优先使用\n4. 长按 OK（手机长按画面）呼出线路面板，可手动选择要看的线路",
   "apkUrls": [
-    "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.4/henan-livetv-1.0.4.apk",
-    "https://ghproxy.net/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.4/henan-livetv-1.0.4.apk",
-    "https://gh-proxy.com/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.4/henan-livetv-1.0.4.apk"
+    "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.5/henan-livetv-1.0.5.apk",
+    "https://ghproxy.net/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.5/henan-livetv-1.0.5.apk",
+    "https://gh-proxy.com/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.5/henan-livetv-1.0.5.apk"
   ]
 }
