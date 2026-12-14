@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "key": "telecom",
+      "name": "中国电信直播源",
+      "file": "telecom.txt",
+      "channels": 558,
+      "updated": "2026-12-12",
+      "note": "河南电信网络实测双源版，每频道保留最快的 2 条地址"
+    },
+    {
+      "key": "unicom",
+      "name": "中国联通直播源",
+      "file": "unicom.txt",
+      "channels": 549,
+      "updated": "2026-12-12",
+      "note": "多线路合并版，每频道最多 10 条地址"
+    },
+    {
+      "key": "mobile",
+      "name": "中国移动直播源",
+      "file": "mobile.txt",
+      "channels": 577,
+      "updated": "2026-12-12",
+      "note": "多线路合并版，每频道最多 10 条地址"
+    }
+  ]
+}
