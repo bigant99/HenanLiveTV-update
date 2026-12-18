@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "size": 5497661,
-  "sha256": "b0f8faae813871e60758af419cdeec63b9162f0768c0649fe90458973baf52af",
-  "changelog": "1. 新增「在线更新源」：按电信/联通/移动分类一键下载或更新直播源\n2. 缓冲超过 6 秒自动切换下一条线路，不再停留在坏源上\n3. 连续稳定播放 45 秒的线路自动记为首选，下次进台优先使用\n4. 长按 OK（手机长按画面）呼出线路面板，可手动选择要看的线路",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "size": 5499045,
+  "sha256": "bf7b0ce0760b27eafc1cac26bf3ac6386d54aa3d41ac3d21ea665cecd9e7a96b",
+  "changelog": "修复：电视盒子上「在线更新源」用遥控器无法选择下载的问题。现在打开后方向键可直接聚焦各运营商源，按 OK 键即开始下载或更新。",
   "apkUrls": [
-    "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.5/henan-livetv-1.0.5.apk",
-    "https://ghproxy.net/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.5/henan-livetv-1.0.5.apk",
-    "https://gh-proxy.com/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.5/henan-livetv-1.0.5.apk"
+    "https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.6/henan-livetv-1.0.6.apk",
+    "https://ghproxy.net/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.6/henan-livetv-1.0.6.apk",
+    "https://gh-proxy.com/https://github.com/bigant99/HenanLiveTV-update/releases/download/v1.0.6/henan-livetv-1.0.6.apk"
   ]
 }
